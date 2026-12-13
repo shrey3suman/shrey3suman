@@ -1,24 +1,29 @@
-Hi, I'm Shreya Suman
+## Hi, I'm Shreya Suman
 
-Undergraduate studying Data Science, Management, and Computing. I enjoy building interactive web experiences, tinkering with hardware, and documenting technical workflows clearly.
-• Currently exploring: Newcomer onboarding & documentation flows at Gemara (gemaraproj/website#99)
-• What I build with:
-	• Web & Scripting: TypeScript, Python, and gamified frontend experiments
-	• Hardware / IoT: ESP32 microcontroller builds
-	• Currently learning: Rust, CUE, and Go CLI tooling
-	• Environment & Workflow: Ubuntu Linux, Git & GitHub, Markdown, and AI-assisted development tools
+Undergraduate studying **Data Science, Management, and Computing**.
 
-<!--
-**shrey3suman/shrey3suman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy building interactive web experiences, tinkering with hardware, and writing clear documentation when exploring new tools.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Exploring
+
+- **Open-Source Security & Onboarding:** Testing newcomer workflows and documentation friction at [Gemara](https://github.com) (`gemaraproj/website#99`)
+- **Systems & CLI Tooling:** Learning **Rust**, **CUE**, and **Go**
+
+---
+
+### Tech Stack & Interests
+
+| Area | Tools & Technologies |
+| :--- | :--- |
+| **Web & Frontend** | TypeScript, JavaScript, Gamified UI Experiments |
+| **Scripting & Data** | Python, Data Analysis Workflows |
+| **Hardware & IoT** | ESP32 Microcontroller Builds |
+| **Environment & Workflow** | Ubuntu Linux, Git & GitHub, Markdown, AI-Assisted Tooling |
+
+---
+
+### Contribution Activity
+
+![Snake animation](https://githubusercontent.com)
