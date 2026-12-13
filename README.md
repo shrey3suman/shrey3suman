@@ -1,4 +1,12 @@
-## Hi there 👋
+Hi, I'm Shreya Suman
+
+Undergraduate studying Data Science, Management, and Computing. I enjoy building interactive web experiences, tinkering with hardware, and documenting technical workflows clearly.
+• Currently exploring: Newcomer onboarding & documentation flows at Gemara (gemaraproj/website#99)
+• What I build with:
+	• Web & Scripting: TypeScript, Python, and gamified frontend experiments
+	• Hardware / IoT: ESP32 microcontroller builds
+	• Currently learning: Rust, CUE, and Go CLI tooling
+	• Environment & Workflow: Ubuntu Linux, Git & GitHub, Markdown, and AI-assisted development tools
 
 <!--
 **shrey3suman/shrey3suman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
